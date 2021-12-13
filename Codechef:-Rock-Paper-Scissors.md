@@ -16,7 +16,7 @@ The main idea for this one is making the algorithm perform better than O(n²), a
       }
       w_moves[i] = play;
 ```
-An example: For SSPR, w(1) = w(2)
+An example: For SSPR, w(1) = w(2), and remember, we are calculating winners from the back, right?
 
 ---
 I hope I have given you a useful hint or two for this problem. Have fun!
